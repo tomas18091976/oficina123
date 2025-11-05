@@ -1,0 +1,29 @@
+{
+  "slug": "troca-de-oleo",
+  "title": "Troca de Óleo do Motor",
+  "level": "Iniciante",
+  "duration": "30-60 min",
+  "tools": [
+    "Chave de bujão",
+    "Recipiente para óleo",
+    "Funil",
+    "Filtro novo",
+    "Óleo correto"
+  ],
+  "safety": [
+    "Usar luvas e óculos.",
+    "Apoiar o veículo em cavaletes.",
+    "Deixar o motor arrefecer."
+  ],
+  "steps": [
+    "Elevar e apoiar o veículo em segurança.",
+    "Retirar o bujão e escorrer o óleo para o recipiente.",
+    "Substituir o filtro de óleo.",
+    "Recolocar o bujão (torque recomendado).",
+    "Adicionar óleo novo e verificar o nível."
+  ],
+  "tips": [
+    "Registar quilometragem/data.",
+    "Reciclar o óleo usado."
+  ]
+}

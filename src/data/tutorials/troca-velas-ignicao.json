@@ -1,0 +1,25 @@
+{
+  "slug": "troca-velas-ignicao",
+  "title": "Troca de Velas de Ignição",
+  "level": "Intermédio",
+  "duration": "30-90 min",
+  "tools": [
+    "Chave de velas",
+    "Dinamométrica"
+  ],
+  "safety": [
+    "Motor frio.",
+    "Evitar sujidade nos cilindros."
+  ],
+  "steps": [
+    "Desligar conectores e remover bobinas.",
+    "Remover velas antigas.",
+    "Conferir folga das novas (se aplicável).",
+    "Instalar novas com torque especificado.",
+    "Montar bobinas e conectores."
+  ],
+  "tips": [
+    "Fazer uma vela de cada vez.",
+    "Usar pasta dielétrica se recomendado."
+  ]
+}

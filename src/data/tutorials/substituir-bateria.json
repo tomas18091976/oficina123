@@ -1,0 +1,25 @@
+{
+  "slug": "substituir-bateria",
+  "title": "Substituição da Bateria",
+  "level": "Iniciante",
+  "duration": "20-40 min",
+  "tools": [
+    "Chave 10/12mm",
+    "Memória OBD (opcional)"
+  ],
+  "safety": [
+    "Usar óculos.",
+    "Desligar primeiro o terminal negativo (-)."
+  ],
+  "steps": [
+    "Localizar a bateria e retirar coberturas.",
+    "Desligar negativo e depois positivo.",
+    "Retirar braçadeira e remover bateria.",
+    "Colocar a nova, fixar e ligar positivo e depois negativo.",
+    "Inicializar janelas/rádio se necessário."
+  ],
+  "tips": [
+    "Confirmar amperagem e dimensões.",
+    "Reciclar a bateria antiga."
+  ]
+}

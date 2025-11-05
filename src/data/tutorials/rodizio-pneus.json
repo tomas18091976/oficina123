@@ -1,0 +1,27 @@
+{
+  "slug": "rodizio-pneus",
+  "title": "Rodízio de Pneus",
+  "level": "Iniciante",
+  "duration": "30-60 min",
+  "tools": [
+    "Macaco",
+    "Cavaletes",
+    "Chave de rodas",
+    "Dinamométrica"
+  ],
+  "safety": [
+    "Travar o veículo e usar calços.",
+    "Apoiar em cavaletes."
+  ],
+  "steps": [
+    "Soltar porcas com o carro no chão.",
+    "Elevar e apoiar em cavaletes.",
+    "Trocar posições segundo o padrão recomendado.",
+    "Apertar porcas em cruz com torque correto.",
+    "Ajustar pressão."
+  ],
+  "tips": [
+    "Confirmar padrão no manual.",
+    "Avaliar desgaste."
+  ]
+}

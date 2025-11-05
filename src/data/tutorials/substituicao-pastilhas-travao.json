@@ -1,0 +1,26 @@
+{
+  "slug": "substituicao-pastilhas-travao",
+  "title": "Substituição de Pastilhas de Travão (dianteiras)",
+  "level": "Intermédio",
+  "duration": "60-120 min",
+  "tools": [
+    "Chave de rodas",
+    "Chaves sextavadas",
+    "Espremedor de pistão"
+  ],
+  "safety": [
+    "Apoiar o veículo em cavaletes.",
+    "Não pressionar pedal com pinças desmontadas."
+  ],
+  "steps": [
+    "Soltar porcas e elevar o veículo.",
+    "Retirar roda e desapertar parafusos da pinça.",
+    "Retirar pastilhas, recuar pistão.",
+    "Instalar pastilhas novas e reapertar.",
+    "Assentar pastilhas com travagens suaves."
+  ],
+  "tips": [
+    "Limpar e lubrificar guias.",
+    "Verificar discos."
+  ]
+}
